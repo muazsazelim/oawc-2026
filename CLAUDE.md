@@ -198,18 +198,6 @@ CLAUDE.md
 - Database: ticket and merch each need storage (one free database with separate tables, or two small ones).
   Venue needs none.
 
-## Timeline (to Jan 11, 2027)
-
-- **Dec 21-27:** Plain ticket site (seat map, hold, fake checkout). Plain venue and merch sites with data.
-  **Spike first:** prove that a ticket-site helper can call the merch site's `create_preorder` tool across
-  origins with consent and confirmation. If it fails, fallback = pre-filled link to the merch order page.
-- **Dec 28-Jan 3:** Ticket helpers, venue helpers, merch helpers. Cross-site calls working end to end.
-- **Jan 4-8:** Admin pages and admin helpers, queue + pre-filled details, limits, re-consent hashing.
-- **Jan 9-10:** Video (narrated by me), screenshots, Devpost description, public repo, final checks.
-- **Jan 11:** Deadline 8:00am PST. Submit the day before.
-
-Cuts if behind: queue becomes a simple counter; admin helper is reports-only; skip the conformance checker.
-
 ## Open questions / to verify
 
 - Does the runtime show its own confirmation for a declared MCP tool that writes data, or must we add one?
